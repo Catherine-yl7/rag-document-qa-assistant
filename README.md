@@ -14,8 +14,8 @@
 - **量化评估**：自建 10 题评测集计算检索 `Hit@5 / MRR`，并使用 RAGAS 评估 `Faithfulness / Answer Relevancy / Context Precision / Context Recall`。
 - **现代化前端**：支持深浅主题切换、示例问题引导、流式打字光标、引用标签点击定位来源卡片。
 - **容器化部署**：提供 Dockerfile 与 docker-compose 配置。
-![浅色界面](docs/screenshots/ui-light.png)
-![深色界面](docs/screenshots/ui-dark.png)
+![浅色界面](screenshots/ui-light.png)
+![深色界面](screenshots/ui-dark.png)
 
 ---
 
